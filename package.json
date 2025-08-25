@@ -1,0 +1,27 @@
+{
+  "name": "visual-memory-trainer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "start": "NODE_ENV=production node server/dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evanzhaodev/visual-memory-trainer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/evanzhaodev/visual-memory-trainer/issues"
+  },
+  "homepage": "https://github.com/evanzhaodev/visual-memory-trainer#readme",
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  }
+}
